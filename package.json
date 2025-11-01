@@ -1,17 +1,18 @@
 {
-  "name": "backend_part1",
+  "name": "backend_part2",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-     "start": "nodemon server.js"
+    "start": "nodemon server.js"
   },
   "author": "Kiet Duong",
   "license": "ISC",
   "description": "",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
   },
   "devDependencies": {
     "eslint": "^9.38.0",
